@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "863767600784",
+    "project_id": "emptracker-2f609",
+    "storage_bucket": "emptracker-2f609.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863767600784:android:58e5f76b0b7a52e3790215",
+        "android_client_info": {
+          "package_name": "com.example.emped"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAafMMawPItdbFdS4Tk3IrY5JjQSdKDfPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
